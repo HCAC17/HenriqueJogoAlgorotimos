@@ -1,0 +1,2899 @@
+fileFormatVersion: 2
+guid: 62d0681a9db65094183ddf9dcf69a737
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8713153708915454763
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_0
+  - first:
+      213: -3081452197325814181
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_1
+  - first:
+      213: 7212977608070486097
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_2
+  - first:
+      213: 1879961872226180839
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_3
+  - first:
+      213: 2792590336032665290
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_4
+  - first:
+      213: 2386967356195134960
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_5
+  - first:
+      213: -5933437403245100006
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_6
+  - first:
+      213: -488214717542562241
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_7
+  - first:
+      213: -1529997906005528779
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_8
+  - first:
+      213: 5632819446488536417
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_9
+  - first:
+      213: -5737086294846459203
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_10
+  - first:
+      213: -6223075532289237586
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_11
+  - first:
+      213: -4296535827132565416
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_12
+  - first:
+      213: 8342966987186365698
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_13
+  - first:
+      213: -5961594951754287576
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_14
+  - first:
+      213: -7249124480883623268
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_15
+  - first:
+      213: -9013753419512360651
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_16
+  - first:
+      213: 7986045650115787340
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_17
+  - first:
+      213: 2978595239230067340
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_18
+  - first:
+      213: 82735293888101023
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_19
+  - first:
+      213: 6259905917163655941
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_20
+  - first:
+      213: 4444758103310358920
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_21
+  - first:
+      213: 3442865531755068896
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_22
+  - first:
+      213: 124135909575145626
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_23
+  - first:
+      213: 8031990739883332662
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_24
+  - first:
+      213: -5520370272459715307
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_25
+  - first:
+      213: -7555989980693076870
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_26
+  - first:
+      213: -7533133443564201762
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_27
+  - first:
+      213: -921816966468749403
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_28
+  - first:
+      213: -791789644031674544
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_29
+  - first:
+      213: -436523212040918284
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_30
+  - first:
+      213: 8816951092627081427
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_31
+  - first:
+      213: -4440898731421779153
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_32
+  - first:
+      213: 5696277123283854942
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_33
+  - first:
+      213: -8523170512143884742
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_34
+  - first:
+      213: -4767548883503297894
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_35
+  - first:
+      213: 2288173291935816717
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_36
+  - first:
+      213: 7926779383041782692
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_37
+  - first:
+      213: 4853993617703357730
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_38
+  - first:
+      213: 3677744672867281149
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_39
+  - first:
+      213: 7942341264227189136
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_40
+  - first:
+      213: -1963493515358915282
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_41
+  - first:
+      213: -8060135911338185438
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_42
+  - first:
+      213: -8297205329449619741
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_43
+  - first:
+      213: 1627332895725720578
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_44
+  - first:
+      213: -8852277412350009043
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_45
+  - first:
+      213: -5718154595910140584
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_46
+  - first:
+      213: 7410250382582182327
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_47
+  - first:
+      213: -6985469191722979545
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_48
+  - first:
+      213: -581274964986583853
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_49
+  - first:
+      213: 2128004727949558295
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_50
+  - first:
+      213: 3727936505992395681
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_51
+  - first:
+      213: -7383731510856366714
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_52
+  - first:
+      213: 8790010384783511509
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_53
+  - first:
+      213: -6816948983742461161
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_54
+  - first:
+      213: 4700453106301383175
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_55
+  - first:
+      213: 2966424961198141463
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_56
+  - first:
+      213: -5169752566667244034
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_57
+  - first:
+      213: 1681062773133997900
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_58
+  - first:
+      213: 1149949245515267719
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_59
+  - first:
+      213: -9191664884486189332
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_60
+  - first:
+      213: 7795064050592218981
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_61
+  - first:
+      213: 1881760682984800699
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_62
+  - first:
+      213: 1205266592401180593
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_63
+  - first:
+      213: 7634120003588916923
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_64
+  - first:
+      213: 8539017014628536107
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_65
+  - first:
+      213: -414412664698373289
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_66
+  - first:
+      213: 557800434793043158
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_67
+  - first:
+      213: -4761985415174560369
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_68
+  - first:
+      213: -6623446138551753837
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_69
+  - first:
+      213: -8366501461761558552
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_70
+  - first:
+      213: 7598989533887475948
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_71
+  - first:
+      213: -3021718357738772909
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_72
+  - first:
+      213: 4017990074437165633
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_73
+  - first:
+      213: 7395634996702551358
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_74
+  - first:
+      213: -1563344874186740357
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_75
+  - first:
+      213: -4752916234195234028
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_76
+  - first:
+      213: 5481242399868332763
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_77
+  - first:
+      213: 3179286970349323137
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_78
+  - first:
+      213: -4981934850752551539
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_79
+  - first:
+      213: 1111795778924993860
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_80
+  - first:
+      213: 8340274924687522217
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_81
+  - first:
+      213: 4017039408846707175
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_82
+  - first:
+      213: 4259755215328973561
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_83
+  - first:
+      213: -5346011120794942841
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_84
+  - first:
+      213: -8323831096021366905
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_85
+  - first:
+      213: -7125264601426289566
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_86
+  - first:
+      213: 4170388699229831462
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_87
+  - first:
+      213: 3157633353701091068
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_88
+  - first:
+      213: 403983123176271583
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_89
+  - first:
+      213: 9080668591299394721
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_90
+  - first:
+      213: 7983144432312603080
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_91
+  - first:
+      213: -1795958551936758235
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_92
+  - first:
+      213: 5836545587215617337
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_93
+  - first:
+      213: 3650573585575142798
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_94
+  - first:
+      213: -9106842528333032489
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_95
+  - first:
+      213: -1939224240867880444
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_96
+  - first:
+      213: 8137499354116514309
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_97
+  - first:
+      213: -2516235323425535972
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_98
+  - first:
+      213: 1265701830402833213
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_99
+  - first:
+      213: 3968391939765954417
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_100
+  - first:
+      213: 6875524757347871564
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_101
+  - first:
+      213: -1001075398174475988
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_102
+  - first:
+      213: 6367557591145085043
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_103
+  - first:
+      213: 1853746509108883380
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_104
+  - first:
+      213: -6369373786119552181
+    second: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_105
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 444
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23784d42275be870800000000000000
+      internalID: 8713153708915454763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 427
+        width: 51
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b564c028d8b7c35d0800000000000000
+      internalID: -3081452197325814181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 427
+        width: 28
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15853e52be4a91460800000000000000
+      internalID: 7212977608070486097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 427
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eed151cc57f61a10800000000000000
+      internalID: 1879961872226180839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 427
+        width: 23
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace6a666d1641c620800000000000000
+      internalID: 2792590336032665290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 427
+        width: 22
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdd67ce926302120800000000000000
+      internalID: 2386967356195134960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 427
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a144f825e1238ada0800000000000000
+      internalID: -5933437403245100006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 427
+        width: 25
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3602c21d438939f0800000000000000
+      internalID: -488214717542562241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 427
+        width: 21
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53fe271c20b54cae0800000000000000
+      internalID: -1529997906005528779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 427
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1659cdf417bcb2e40800000000000000
+      internalID: 5632819446488536417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 427
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db23ae54966c160b0800000000000000
+      internalID: -5737086294846459203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 379
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead997f46c133a9a0800000000000000
+      internalID: -6223075532289237586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 379
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8583603ed63af54c0800000000000000
+      internalID: -4296535827132565416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 379
+        width: 31
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205ed0c954c28c370800000000000000
+      internalID: 8342966987186365698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 379
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8267ced2af8244da0800000000000000
+      internalID: -5961594951754287576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 379
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9af75031bfe56b90800000000000000
+      internalID: -7249124480883623268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 379
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531d0099507b8e280800000000000000
+      internalID: -9013753419512360651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 379
+        width: 30
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a7437f43224de60800000000000000
+      internalID: 7986045650115787340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 379
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c825afbb698165920800000000000000
+      internalID: 2978595239230067340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 379
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a769abf4fe52100800000000000000
+      internalID: 82735293888101023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 379
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 503d7e7e347afd650800000000000000
+      internalID: 6259905917163655941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 380
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8895a5412f3fead30800000000000000
+      internalID: 4444758103310358920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 333
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed72b5c5f387cf20800000000000000
+      internalID: 3442865531755068896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 334
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98b81ab3f409b100800000000000000
+      internalID: 124135909575145626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 334
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63419f9c50d577f60800000000000000
+      internalID: 8031990739883332662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 334
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d89614c74b363b0800000000000000
+      internalID: -5520370272459715307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 332
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74e06a552bb32790800000000000000
+      internalID: -7555989980693076870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 332
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed89dba9b0fe47790800000000000000
+      internalID: -7533133443564201762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 335
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7b3bd5a5c0533f0800000000000000
+      internalID: -921816966468749403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 332
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057b8aa838ff205f0800000000000000
+      internalID: -791789644031674544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 332
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faa612937821f9f0800000000000000
+      internalID: -436523212040918284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 332
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d88706fd4a1c5a70800000000000000
+      internalID: 8816951092627081427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 335
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b3f16f122ce52c0800000000000000
+      internalID: -4440898731421779153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 284
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56a48b0ddd3d0f40800000000000000
+      internalID: 5696277123283854942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 284
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e549fa39d97b980800000000000000
+      internalID: -8523170512143884742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 284
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ac97dcc8346ddb0800000000000000
+      internalID: -4767548883503297894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 284
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cde5a5c7931cf10800000000000000
+      internalID: 2288173291935816717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 284
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3781bd9d3910e60800000000000000
+      internalID: 7926779383041782692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 284
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22dc83d4a79dc5340800000000000000
+      internalID: 4853993617703357730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 284
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8e6d06b49f90330800000000000000
+      internalID: 3677744672867281149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 284
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 091403bac4dd83e60800000000000000
+      internalID: 7942341264227189136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 284
+        width: 34
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25bf320d0540c4e0800000000000000
+      internalID: -1963493515358915282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 284
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d6153d715a42090800000000000000
+      internalID: -8060135911338185438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 284
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee6dad96b76adc80800000000000000
+      internalID: -8297205329449619741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 237
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2041a0d85a2759610800000000000000
+      internalID: 1627332895725720578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_45
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 237
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d21e9a74894662580800000000000000
+      internalID: -8852277412350009043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_46
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 237
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d320ce0b805a0b0800000000000000
+      internalID: -5718154595910140584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_47
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 237
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b17386367f76d660800000000000000
+      internalID: 7410250382582182327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_48
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 237
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72faaedd7c0ae0f90800000000000000
+      internalID: -6985469191722979545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_49
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 237
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4a523cf75eee7f0800000000000000
+      internalID: -581274964986583853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_50
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 237
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71209c18601388d10800000000000000
+      internalID: 2128004727949558295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_51
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 237
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab33e0308a4cb330800000000000000
+      internalID: 3727936505992395681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_52
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 237
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6854c82cf47b78990800000000000000
+      internalID: -7383731510856366714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_53
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 237
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df040d9fd36cf970800000000000000
+      internalID: 8790010384783511509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_54
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 237
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b021c54055561a0800000000000000
+      internalID: -6816948983742461161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_55
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 189
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702b974323d5b3140800000000000000
+      internalID: 4700453106301383175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_56
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 189
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710311119cbda2920800000000000000
+      internalID: 2966424961198141463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_57
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 189
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd822f5e695148b0800000000000000
+      internalID: -5169752566667244034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_58
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 191
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47f8cd7fa5545710800000000000000
+      internalID: 1681062773133997900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_59
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 190
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e7aa00fb075ff00800000000000000
+      internalID: 1149949245515267719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_60
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 189
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceec4c1bc75a07080800000000000000
+      internalID: -9191664884486189332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_61
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 189
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f77f83471ad2c60800000000000000
+      internalID: 7795064050592218981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_62
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 189
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb10b950f5b5d1a10800000000000000
+      internalID: 1881760682984800699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_63
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 189
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7c7bb7497f9b010800000000000000
+      internalID: 1205266592401180593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_64
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 189
+        width: 27
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb60f9a22b7d1f960800000000000000
+      internalID: 7634120003588916923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_65
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 189
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f43ffabbea08670800000000000000
+      internalID: 8539017014628536107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_66
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 141
+        width: 30
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bfa3a80e5bf3af0800000000000000
+      internalID: -414412664698373289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_67
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 141
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d4d5634a84bdb700800000000000000
+      internalID: 557800434793043158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_68
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 141
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85ede6be770aedb0800000000000000
+      internalID: -4761985415174560369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_69
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 141
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 393a0ba54dac414a0800000000000000
+      internalID: -6623446138551753837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_70
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 141
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e77ae68f3734eb80800000000000000
+      internalID: -8366501461761558552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_71
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 141
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce0364b48b8057960800000000000000
+      internalID: 7598989533887475948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_72
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 143
+        width: 34
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35624b3d923b016d0800000000000000
+      internalID: -3021718357738772909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_73
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 141
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1426fd93fa4c2c730800000000000000
+      internalID: 4017990074437165633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_74
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 141
+        width: 23
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d17e288d292a660800000000000000
+      internalID: 7395634996702551358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_75
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 141
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7deba0be12ed4ae0800000000000000
+      internalID: -1563344874186740357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_76
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 141
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4131b95fddf3a0eb0800000000000000
+      internalID: -4752916234195234028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_77
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 94
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda26fbfbe8411c40800000000000000
+      internalID: 5481242399868332763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_78
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 94
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18303baa7a81f1c20800000000000000
+      internalID: 3179286970349323137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_79
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 94
+        width: 21
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8561ce06ac9cdab0800000000000000
+      internalID: -4981934850752551539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_80
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 103
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d5a91de54ed6f00800000000000000
+      internalID: 1111795778924993860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_81
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 97
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9f817fadb9eb370800000000000000
+      internalID: 8340274924687522217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_82
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 97
+        width: 28
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e99d052f046fb730800000000000000
+      internalID: 4017039408846707175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_83
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 97
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f21dc79cc0bd1b30800000000000000
+      internalID: 4259755215328973561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_84
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 97
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782cab3c5372fc5b0800000000000000
+      internalID: -5346011120794942841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_85
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 94
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787cb4f38bfcb7c80800000000000000
+      internalID: -8323831096021366905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_86
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 94
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c1255a899fd1d90800000000000000
+      internalID: -7125264601426289566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_87
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 94
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621c5e02d6230e930800000000000000
+      internalID: 4170388699229831462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_88
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 46
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6674a2eca22db20800000000000000
+      internalID: 3157633353701091068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_89
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 46
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdeac28928c3b9500800000000000000
+      internalID: 403983123176271583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_90
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 46
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac727be8f3050e70800000000000000
+      internalID: 9080668591299394721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_91
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 46
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c151ae8093d9ce60800000000000000
+      internalID: 7983144432312603080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_92
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 46
+        width: 26
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e0c7066397317e0800000000000000
+      internalID: -1795958551936758235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_93
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 46
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d4c59c9439ff050800000000000000
+      internalID: 5836545587215617337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_94
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 49
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8561a2a55179a230800000000000000
+      internalID: 3650573585575142798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_95
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 46
+        width: 27
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d31a4978fefd9180800000000000000
+      internalID: -9106842528333032489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_96
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 46
+        width: 24
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4025e3fc3dd7615e0800000000000000
+      internalID: -1939224240867880444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_97
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 46
+        width: 26
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502e51a5c843ee070800000000000000
+      internalID: 8137499354116514309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_98
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 49
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c184eef0e49841dd0800000000000000
+      internalID: -2516235323425535972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_99
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bf8b8db1da09110800000000000000
+      internalID: 1265701830402833213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_100
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 0
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 177e54b917f821730800000000000000
+      internalID: 3968391939765954417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_101
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 0
+        width: 32
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4baf16b655ca6f50800000000000000
+      internalID: 6875524757347871564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_102
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c297d62ba377b12f0800000000000000
+      internalID: -1001075398174475988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_103
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 0
+        width: 25
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3787b0374eb1e5850800000000000000
+      internalID: 6367557591145085043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_104
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 0
+        width: 24
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf2e03e0a4d9b910800000000000000
+      internalID: 1853746509108883380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_105
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 0
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43c8a4b9407b97a0800000000000000
+      internalID: -6369373786119552181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_0: 8713153708915454763
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_1: -3081452197325814181
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_10: -5737086294846459203
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_100: 3968391939765954417
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_101: 6875524757347871564
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_102: -1001075398174475988
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_103: 6367557591145085043
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_104: 1853746509108883380
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_105: -6369373786119552181
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_11: -6223075532289237586
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_12: -4296535827132565416
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_13: 8342966987186365698
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_14: -5961594951754287576
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_15: -7249124480883623268
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_16: -9013753419512360651
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_17: 7986045650115787340
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_18: 2978595239230067340
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_19: 82735293888101023
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_2: 7212977608070486097
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_20: 6259905917163655941
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_21: 4444758103310358920
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_22: 3442865531755068896
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_23: 124135909575145626
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_24: 8031990739883332662
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_25: -5520370272459715307
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_26: -7555989980693076870
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_27: -7533133443564201762
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_28: -921816966468749403
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_29: -791789644031674544
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_3: 1879961872226180839
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_30: -436523212040918284
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_31: 8816951092627081427
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_32: -4440898731421779153
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_33: 5696277123283854942
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_34: -8523170512143884742
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_35: -4767548883503297894
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_36: 2288173291935816717
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_37: 7926779383041782692
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_38: 4853993617703357730
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_39: 3677744672867281149
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_4: 2792590336032665290
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_40: 7942341264227189136
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_41: -1963493515358915282
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_42: -8060135911338185438
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_43: -8297205329449619741
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_44: 1627332895725720578
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_45: -8852277412350009043
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_46: -5718154595910140584
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_47: 7410250382582182327
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_48: -6985469191722979545
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_49: -581274964986583853
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_5: 2386967356195134960
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_50: 2128004727949558295
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_51: 3727936505992395681
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_52: -7383731510856366714
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_53: 8790010384783511509
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_54: -6816948983742461161
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_55: 4700453106301383175
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_56: 2966424961198141463
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_57: -5169752566667244034
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_58: 1681062773133997900
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_59: 1149949245515267719
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_6: -5933437403245100006
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_60: -9191664884486189332
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_61: 7795064050592218981
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_62: 1881760682984800699
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_63: 1205266592401180593
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_64: 7634120003588916923
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_65: 8539017014628536107
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_66: -414412664698373289
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_67: 557800434793043158
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_68: -4761985415174560369
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_69: -6623446138551753837
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_7: -488214717542562241
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_70: -8366501461761558552
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_71: 7598989533887475948
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_72: -3021718357738772909
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_73: 4017990074437165633
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_74: 7395634996702551358
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_75: -1563344874186740357
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_76: -4752916234195234028
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_77: 5481242399868332763
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_78: 3179286970349323137
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_79: -4981934850752551539
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_8: -1529997906005528779
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_80: 1111795778924993860
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_81: 8340274924687522217
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_82: 4017039408846707175
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_83: 4259755215328973561
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_84: -5346011120794942841
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_85: -8323831096021366905
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_86: -7125264601426289566
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_87: 4170388699229831462
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_88: 3157633353701091068
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_89: 403983123176271583
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_9: 5632819446488536417
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_90: 9080668591299394721
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_91: 7983144432312603080
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_92: -1795958551936758235
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_93: 5836545587215617337
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_94: 3650573585575142798
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_95: -9106842528333032489
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_96: -1939224240867880444
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_97: 8137499354116514309
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_98: -2516235323425535972
+      Custom___Edited_-_Sonic_the_Hedgehog_Customs_-_Sonic_the_Hedgehog_-_Sonic-removebg-preview_99: 1265701830402833213
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
